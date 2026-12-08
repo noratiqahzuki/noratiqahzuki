@@ -12,7 +12,9 @@ and I'm turning those experiences into project management case studies.
 
 ## 🛠️ Skills
 **Project Management:** Planning · Scheduling · Risk Management · Stakeholder Communication · Budgeting
+
 **Engineering:** Process Improvement · Maintenance Planning · FMEA · Root Cause Analysis
+
 **Data Analysis:** KPI Tracking · Demand Analysis · Dashboards · Excel 
 
 ## 🎓 Background
