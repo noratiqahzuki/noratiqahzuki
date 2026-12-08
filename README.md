@@ -1,4 +1,22 @@
-## Hi there 👋
+
+# Hi, I'm Noratiqah 👋
+
+**Aspiring Project Manager | Small Business Founder**
+
+I've planned, launched and run two small businesses in Malaysia,
+and I'm turning those experiences into project management case studies.
+
+## 📁 Featured Case Studies
+- 💐 [Adekbadek Bouquet](https://www.instagram.com/bouquet.adekbadek?avpt=eXhnYXhrM2R3azB1) – Surprise bouquet delivery service
+- 🏕️ [Peeknik.my](https://www.instagram.com/peeknik.my?jplx=MXY5dW54ejg2d3Z1bg==) – Rental service operations
+
+## 🛠️ Skills
+Project Planning · Scheduling · Risk Management · Stakeholder
+Communication · Budgeting · Process Improvement · Customer Operations
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/noratiqahmohdzuki/
+- Email: noratiqah.zuki@gmail.com
 
 <!--
 **noratiqahzuki/noratiqahzuki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
