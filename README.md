@@ -11,8 +11,13 @@ and I'm turning those experiences into project management case studies.
 - 🏕️ [Peeknik.my](https://www.instagram.com/peeknik.my?jplx=MXY5dW54ejg2d3Z1bg==) – Rental service operations
 
 ## 🛠️ Skills
-Project Planning · Scheduling · Risk Management · Stakeholder
-Communication · Budgeting · Process Improvement · Customer Operations
+**Project Management:** Planning · Scheduling · Risk Management · Stakeholder Communication · Budgeting
+**Engineering:** Process Improvement · Maintenance Planning · FMEA · Root Cause Analysis
+**Data Analysis:** KPI Tracking · Demand Analysis · Dashboards · Excel 
+
+## 🎓 Background
+- B.Eng. Mechanical Engineering
+- Data Analysis Certification, DevOps Institute 
 
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/noratiqahmohdzuki/
