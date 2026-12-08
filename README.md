@@ -1,7 +1,7 @@
 
 # Hi, I'm Noratiqah 👋
 
-**Aspiring Project Manager | Small Business Founder**
+**Mechanical Engineer| Project Management Engineer | Small Business Founder**
 
 I've planned, launched and run two small businesses in Malaysia,
 and I'm turning those experiences into project management case studies.
@@ -17,7 +17,7 @@ and I'm turning those experiences into project management case studies.
 
 ## 🎓 Background
 - B.Eng. Mechanical Engineering
-- Data Analysis Certification, DevOps Institute 
+- Data Science Foundation & Analysis Certification, DevOps Institute 
 
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/noratiqahmohdzuki/
